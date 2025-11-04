@@ -1,72 +1,245 @@
-[gd_scene load_steps=2 format=3 uid="uid://c38lypr74fifp"]
+[gd_scene load_steps=20 format=3 uid="uid://c38lypr74fifp"]
 
 [ext_resource type="Script" uid="uid://nd02n756rq64" path="res://calculator.gd" id="1_kvxsv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wfhry"]
+bg_color = Color(0.5913557, 0.6966808, 0.7267384, 1)
+border_width_left = 11
+border_width_top = 11
+border_width_right = 11
+border_width_bottom = 11
+border_color = Color(0.29411766, 0.5803922, 0.5686275, 1)
+corner_radius_top_left = 13
+corner_radius_top_right = 13
+corner_radius_bottom_right = 13
+corner_radius_bottom_left = 13
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8s7sf"]
+bg_color = Color(0.5119572, 0.6382137, 0.53659993, 1)
+
+[sub_resource type="Theme" id="Theme_bht02"]
+Panel/styles/panel = SubResource("StyleBoxFlat_wfhry")
+Panel/styles/pressed = SubResource("StyleBoxFlat_8s7sf")
+
+[sub_resource type="Theme" id="Theme_kvxsv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvxsv"]
+bg_color = Color(0.22689414, 0.65024465, 0.8281661, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.6768197, 0.81785864, 0.8964962, 1)
+border_blend = true
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="Theme" id="Theme_wfhry"]
+Button/styles/normal = SubResource("StyleBoxFlat_kvxsv")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_quc1l"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k7ndo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qrjcc"]
+bg_color = Color(0.97150856, 0.29822987, 0.6588882, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.9255638, 0.7535018, 0.7328583, 1)
+border_blend = true
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="Theme" id="Theme_8s7sf"]
+Button/styles/focus = SubResource("StyleBoxFlat_quc1l")
+Button/styles/hover = SubResource("StyleBoxFlat_k7ndo")
+Button/styles/normal = SubResource("StyleBoxFlat_qrjcc")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bht02"]
+bg_color = Color(0.17220959, 0.69930476, 0.5192779, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.6183028, 0.8810114, 0.58556277, 1)
+border_blend = true
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="Theme" id="Theme_n86kn"]
+Button/styles/normal = SubResource("StyleBoxFlat_bht02")
+Button/styles/pressed = null
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5fm7i"]
+bg_color = Color(0.79946274, 0.53190374, 0.29070738, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.84369844, 0.8159743, 0.48784256, 1)
+border_blend = true
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="Theme" id="Theme_f3hxi"]
+Button/styles/normal = SubResource("StyleBoxFlat_5fm7i")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cgfmh"]
+bg_color = Color(0.65770084, 0.5377465, 0.79556125, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.88630795, 0.77060133, 0.74699926, 1)
+border_blend = true
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="Theme" id="Theme_2r0k0"]
+Button/colors/font_color = Color(0.8568618, 0.93020195, 0.25400695, 1)
+Button/colors/font_disabled_color = Color(0.9794876, 0.82688165, 0.887137, 0.5019608)
+Button/styles/disabled = null
+Button/styles/focus = null
+Button/styles/hover = null
+Button/styles/normal = SubResource("StyleBoxFlat_cgfmh")
+Button/styles/pressed = null
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2r0k0"]
+bg_color = Color(0.18576452, 0.17906278, 0.20711297, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.10916085, 0.0453076, 0.11033466, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+
+[sub_resource type="Theme" id="Theme_quc1l"]
+Label/styles/normal = SubResource("StyleBoxFlat_2r0k0")
 
 [node name="calculator" type="Control"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 210.0
-offset_top = 311.0
-offset_right = 210.0
-offset_bottom = 311.0
+offset_left = 8.0
+offset_top = 4.0
+offset_right = 8.0
+offset_bottom = 4.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kvxsv")
 
-[node name="MarginContainer" type="MarginContainer" parent="."]
+[node name="Panel" type="Panel" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 150.0
+offset_top = 200.0
+offset_right = 450.0
+offset_bottom = 600.0
+theme = SubResource("Theme_bht02")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 158.0
+offset_top = 201.0
+offset_right = 436.0
+offset_bottom = 574.0
+theme = SubResource("Theme_kvxsv")
 theme_override_constants/margin_left = 16
 theme_override_constants/margin_top = 16
 theme_override_constants/margin_right = 16
 theme_override_constants/margin_bottom = 16
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 
 [node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 text = "mini"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="HBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 
 [node name="AInput" type="LineEdit" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 placeholder_text = "숫자A"
 
 [node name="BInput" type="LineEdit" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(200, 0)
 layout_mode = 2
 placeholder_text = "숫자B"
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
 layout_mode = 2
 
-[node name="AddBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="AddBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
 layout_mode = 2
+theme = SubResource("Theme_wfhry")
+theme_override_constants/outline_size = 3
 text = "+"
 
-[node name="SubBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="SubBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
 layout_mode = 2
+theme = SubResource("Theme_8s7sf")
+theme_override_constants/outline_size = 3
 text = "-"
 
-[node name="MulBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="MulBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
 layout_mode = 2
+theme = SubResource("Theme_n86kn")
+theme_override_constants/outline_size = 3
 text = "x"
 
-[node name="DivBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="DivBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(40, 40)
 layout_mode = 2
+theme = SubResource("Theme_f3hxi")
+theme_override_constants/outline_size = 3
 text = "÷"
 
-[node name="ClearBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+[node name="ClearBtn" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/HBoxContainer2"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 0)
 layout_mode = 2
+mouse_force_pass_scroll_events = false
+theme = SubResource("Theme_2r0k0")
 text = "Clear"
 
-[node name="ResultLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+[node name="ResultLabel" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 200)
 layout_mode = 2
+theme = SubResource("Theme_quc1l")
+theme_override_font_sizes/font_size = 20
 text = "0"
